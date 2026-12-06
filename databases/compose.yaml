@@ -7,3 +7,8 @@ services:
       POSTGRES_PASSWORD: learning
     ports:
       - "54322:5432"
+
+  mongo:
+    image: mongo:7.0
+    ports:
+      - "54323:27017"
